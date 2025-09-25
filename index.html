@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SAA - Supportive Assistance Application</title> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+
+            /* Gradient hiện đại + animation */
+            background: linear-gradient(135deg, #a1c4fd, #c2e9fb, #d4fc79, #96e6a1);
+            background-size: 400% 400%;
+            animation: gradientShift 12s ease infinite;
+
+            color: #111;
+        }
+
+        @keyframes gradientShift {
+            0% {background-position: 0% 50%;}
+            50% {background-position: 100% 50%;}
+            100% {background-position: 0% 50%;}
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .profile-title {
+            font-size: 2.2em;
+            color: #111;
+            margin-bottom: 5px;
+            font-weight: 600;
+            text-shadow: 0 1px 2px rgba(255,255,255,0.6);
+        }
+
+        .profile-subtitle {
+            font-size: 1em;
+            color: #222;
+            margin-bottom: 30px;
+            font-weight: 300;
+            text-shadow: 0 1px 1px rgba(255,255,255,0.4);
+        }
+
+        .bio-link {
+            display: inline-block;
+            min-width: 250px;
+            margin: 10px auto;
+            padding: 15px 25px;
+
+            /* Glassmorphism style */
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 50px;
+            border: 1px solid rgba(255,255,255,0.3);
+
+            color: #111;
+            font-weight: 500;
+            text-align: center;
+            text-decoration: none;
+
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .bio-link:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        }
+
+        .link-text {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            white-space: nowrap;
+        }
+
+        .link-icon {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+
+        /* Responsive cho điện thoại */
+        @media (max-width: 480px) {
+            .profile-title {
+                font-size: 1.8em;
+            }
+            .profile-subtitle {
+                font-size: 0.9em;
+            }
+            .bio-link {
+                min-width: 200px;
+                padding: 12px 20px;
+                font-size: 0.95em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="profile-title">Welcome back!</h1>
+        <p class="profile-subtitle">I am your Supportive Assistant Application (SAA).</p>
+
+        <a href="https://toving.netlify.app/" class="bio-link">
+            <span class="link-text">
+                <span class="link-icon">📚</span>
+                Randomize 12 Verbs
+            </span>
+        </a>
+        <a href="http://bqt123m.netlify.app/" class="bio-link">
+            <span class="link-text">
+                <span class="link-icon">📝</span>
+                Randomize Irregular Verb
+            </span>
+        </a>
+        <a href="http://prepoft1.netlify.app/" class="bio-link">
+            <span class="link-text">
+                <span class="link-icon">⏰</span>
+                Randomize Preposition of Time
+            </span>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1Ev-_LSDVHdeizAikmwPe70GZd2VnRTRK?usp=drive_link" class="bio-link">
+            <span class="link-text">
+                <span class="link-icon">📁</span>
+                Thư mục Drive
+            </span>
+        </a>
+    </div>
+
+</body>
+</html>
